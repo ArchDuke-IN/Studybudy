@@ -1,0 +1,9 @@
+npm warn Unknown env config "python". This will stop working in the next major version of npm.
+Starting project at /home/engine/project
+Starting Metro Bundler
+The following packages should be updated for best compatibility with the installed expo version:
+  @react-native-async-storage/async-storage@1.24.0 - expected version: 2.2.0
+  react-native-screens@4.20.0 - expected version: ~4.16.0
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
